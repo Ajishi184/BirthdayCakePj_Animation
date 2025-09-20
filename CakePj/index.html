@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Cake</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="CSS birthday cake with candle animation">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cake">
+        <div class="plate"></div>
+        <div class="layer layer-bottom"></div>
+        <div class="layer layer-middle"></div>
+        <div class="layer layer-top"></div>
+        <div class="icing"></div>
+        <div class="drip drip1"></div>
+        <div class="drip drip2"></div>
+        <div class="drip drip3"></div>
+        <div class="candle">
+            <div class="flame"></div>
+        </div>
+    </div>
+    <div class="controls">
+        <button id="lightBtn" type="button">light a candle</button>
+    </div>
+    <div class="letter" aria-hidden="true" role="dialog" aria-modal="true">
+        <button class="letter-close" type="button" aria-label="Close">×</button>
+        <h1>Happy Birthday</h1>
+        <p> word line 1</p>
+        <h2> word line 2</h2>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
